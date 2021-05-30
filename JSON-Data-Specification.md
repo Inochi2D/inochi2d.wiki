@@ -22,6 +22,7 @@ The `meta` section of a puppet contains the meta information about a puppet
 ## Node
 | Type      | Tag       | Value Data                                                                                    |
 |-----------|-----------|-----------------------------------------------------------------------------------------------|
+| string    | type      | The Node's [Type Id](https://github.com/Inochi2D/inochi2d/wiki/Nodes#official-typeids)        |
 | uint      | uuid      | The Node's [unique ID](https://github.com/Inochi2D/inochi2d/wiki/Nodes#uuids)                 |
 | string    | name      | (OPTIONAL) Name of the Node                                                                   |
 | bool      | enabled   | Whether the node is [enabled](https://github.com/Inochi2D/inochi2d/wiki/Nodes#enabled-status) |
