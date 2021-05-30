@@ -79,7 +79,7 @@ The `meta` section of a puppet contains the meta information about a puppet
 *Note: This node is subject to change!*
 | Type                         | Tag            | Value Data                                            |
 |------------------------------|----------------|-------------------------------------------------------|
-| string[]                     | textures       | **SUBJECT TO CHANGE**, texture files to load.         |
+| uint[]                       | textures       | Texture IDs of the textures this part use             |
 | float                        | opacity        | The opacity of the Part                               |
 | [MaskingMode](#masking-mode) | mask_mode      | The masking mode in use, Mask or Dodge                |
 | float                        | mask_threshold | Threshold of pixel opacity before it counts as a mask |
