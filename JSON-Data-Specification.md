@@ -66,7 +66,7 @@ The `meta` section of a puppet contains the meta information about a puppet
 &nbsp;
 
 ## Drawable
-### Inherits from [Node](#Node)
+**_Inherits from [Node](#Node)_**  
 *Note: All subnodes inherit the values from Drawable*
 | Type                  | Tag  | Value Data                  |
 |-----------------------|------|-----------------------------|
@@ -75,7 +75,7 @@ The `meta` section of a puppet contains the meta information about a puppet
 &nbsp;
 
 ## Part
-### Inherits from [Drawable](#Drawable)
+**_Inherits from [Drawable](#Drawable)_**  
 *Note: This node is subject to change!*
 | Type                         | Tag            | Value Data                                            |
 |------------------------------|----------------|-------------------------------------------------------|
@@ -88,13 +88,13 @@ The `meta` section of a puppet contains the meta information about a puppet
 &nbsp;
 
 ## Mask
-### Inherits from [Drawable](#Drawable)
+**_Inherits from [Drawable](#Drawable)_**  
 Mask has no unique values, see Drawable.
 
 &nbsp;
 
 ## PathDeform
-### Inherits from [Node](#Node)
+**_Inherits from [Node](#Node)_**  
 | Type                                    | Tag      | Value Data             |
 |-----------------------------------------|----------|------------------------|
 | [vec2](#vec2)[]                         | joints   | The joints in the path |
