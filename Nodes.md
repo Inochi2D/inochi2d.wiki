@@ -6,7 +6,7 @@ Nodes are built out of a class hierarchy, every node being a subclass of the mai
 Some nodes have their own special subclass (eg. Drawables), which needs to be instantiated at load time through some factory mechanism.  
 Every node has a `typeId` which can be used for this, type ids are of a `string` type.
 
-Every subclassed node of a Node type contain and should encode the values of their parent class.
+**Every subclassed node of a Node type contain and should encode the values of their parent class.**
 
 ## Official TypeIds
 Here's a nonexhaustive list of current typeIds in Inochi2D
