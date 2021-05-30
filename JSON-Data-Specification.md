@@ -4,7 +4,7 @@ The puppet is the root of every puppet in your scene.
 | Type                      | Tag   | Value Data                                                  |
 |---------------------------|-------|-------------------------------------------------------------|
 | [PuppetMeta](#PuppetMeta) | meta  | Metadata of the puppet.                                     |
-| Node                      | nodes | A tree of nodes starting from the auto-generated Root node. |
+| [Node](#Node)             | nodes | A tree of nodes starting from the auto-generated Root node. |
 
 ## PuppetMeta
 The `meta` section of a puppet contains the meta information about a puppet
@@ -20,4 +20,11 @@ The `meta` section of a puppet contains the meta information about a puppet
 
 # Nodes
 ## Node
-TODO
+| Type      | Tag       | Value Data                                                                                    |
+|-----------|-----------|-----------------------------------------------------------------------------------------------|
+| uint      | uuid      | The Node's [unique ID](https://github.com/Inochi2D/inochi2d/wiki/Nodes#uuids)                 |
+| string    | name      | (OPTIONAL) Name of the Node                                                                   |
+| bool      | enabled   | Whether the node is [enabled](https://github.com/Inochi2D/inochi2d/wiki/Nodes#enabled-status) |
+| float     | zsort     | Z Sorting base value                                                                          |
+| Transform | transform | The Node's transform                                                                          |
+| Node[]    | children  | Child nodes                                                                                   |
