@@ -22,6 +22,6 @@ Every Texture entry in the Texture Blob have the following encoding
 There's 3 supported texture formats in Inochi2D, which are the following:
 | ID | Format                                                                                                 |
 |----|--------------------------------------------------------------------------------------------------------|
-| 0  | [PNG - Portable Network Graphics](https://da.wikipedia.org/wiki/Portable_Network_Graphics) (Lossy)     |
+| 0  | [PNG - Portable Network Graphics](https://en.wikipedia.org/wiki/Portable_Network_Graphics) (Lossy)     |
 | 1  | [TGA - Truevision TGA](https://en.wikipedia.org/wiki/Truevision_TGA) (Lossless)                        |
 | 2  | [BC7 - BPTC Texture Compression](https://www.khronos.org/opengl/wiki/BPTC_Texture_Compression) (Lossy) |
