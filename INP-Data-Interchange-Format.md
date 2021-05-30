@@ -1,9 +1,9 @@
 # INP
 INP stands for **In**ochi **P**uppet, and is a VRM/glTF like format for interchanging Inochi2D puppet data.  
-_Note: As new features are added to Inochi2D this format is subject to change._
+_**Note**: As new features are added to Inochi2D this format is subject to change._
 
 ## Format Layout
-All numbers are encoded in Big Endian.
+_**Note**: All numbers are encoded in Big Endian._
 | Length (bytes)   | Contents            | Notes                                                                                                                 |
 |------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | 8                | `TRNSRTS\0`         | The magic bytes for an INP file, these need to be there to tell the INP loader that it's an INP file. (Trans Rights!) |
