@@ -4,12 +4,12 @@ _Note: As new features are added to Inochi2D this format is subject to change._
 
 ## Format Layout
 All numbers are encoded in Big Endian.
-| Length (bytes)   | Contents            | Notes                                                                                                 |
-|------------------|---------------------|-------------------------------------------------------------------------------------------------------|
-| 8                | `TRNSRTS\0`         | The magic bytes for an INP file, these need to be there to tell the INP loader that it's an INP file. |
-| 4                | JSON Payload Length | Length of the JSON Payload                                                                            |
-| *Payload Length* | JSON Data           | The internal JSON data that contains all the model data.                                              |
-| *Till EOF*       | Texture Blob        | The texture blob section contains the texture blobs for this puppet ordered after their texture ID.   |
+| Length (bytes)   | Contents            | Notes                                                                                                                 |
+|------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------|
+| 8                | `TRNSRTS\0`         | The magic bytes for an INP file, these need to be there to tell the INP loader that it's an INP file. (Trans Rights!) |
+| 4                | JSON Payload Length | Length of the JSON Payload                                                                                            |
+| *Payload Length* | JSON Data           | The internal JSON data that contains all the model data.                                                              |
+| *Till EOF*       | Texture Blob        | The texture blob section contains the texture blobs for this puppet ordered after their texture ID.                   |
 
 Every Texture entry in the Texture Blob have the following encoding
 | Length (bytes)   | Contents               | Notes                                                                                               |
