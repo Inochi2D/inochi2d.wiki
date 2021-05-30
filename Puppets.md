@@ -1,11 +1,15 @@
-# Puppet
+# Puppets
+Puppets contains all the data that makes up an Inochi2D puppet, as well as makes sure that Drawables are updated and drawn accordingly to their draw order.
+
+# Data Specification
+## Puppet
 The puppet is the root of every puppet in your scene.
 | Type                      | Tag   | Value Data                                                  |
 |---------------------------|-------|-------------------------------------------------------------|
 | [PuppetMeta](#PuppetMeta) | meta  | Metadata of the puppet.                                     |
 | Node                      | nodes | A tree of nodes starting from the auto-generated Root node. |
 
-# PuppetMeta
+## PuppetMeta
 The `meta` section of a puppet contains the meta information about a puppet
 | Type     | Tag          | Value Data                                                                      |
 |----------|--------------|---------------------------------------------------------------------------------|
