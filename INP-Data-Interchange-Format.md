@@ -19,7 +19,7 @@ Every Texture entry in the Texture Blob have the following encoding
 | *Payload Length* | Texture Data           | Texture Data                                                                                        |
 
 ## Texture Encoding
-There's 3 support image formats in Inochi2D, which are the following:
+There's 3 supported texture formats in Inochi2D, which are the following:
 | ID | Format                                                                                                 |
 |----|--------------------------------------------------------------------------------------------------------|
 | 0  | [PNG - Portable Network Graphics](https://da.wikipedia.org/wiki/Portable_Network_Graphics) (Lossy)     |
