@@ -19,10 +19,10 @@ INP（**In**ochi **P**uppet）は、Inochi2Dパペットデータを置換する
 | *ペイロードの長さ*           | JSONデータ                                                   | 全モデルデータを含む内部JSONデータ                           |
 | 8                            | `TEX_SECT`                                                   | テクスチャセクションヘッダ                                   |
 | 4                            | テクスチャカウント                                           | テクスチャセクションに格納されているテクスチャの数量         |
-| テクスチャブロブの終わりまで | [テクスチャブロブ](https://github.com/Inochi2D/inochi2d/wiki/INP-Data-Interchange-Format#Texture-Blob) | テクスチャブロブセクションは、パペットのテクスチャIDの後に順序付けられたパペットへのテクスチャブロブを含む |
+| テクスチャブロブの終わりまで | [テクスチャブロブ](https://github.com/Inochi2D/inochi2d/wiki/INPデータ置換フォーマット#テクスチャブロブ) | テクスチャブロブセクションは、パペットのテクスチャIDの後に順序付けられたパペットへのテクスチャブロブを含む |
 | 8                            | `EXT_ESCT`                                                   | （任意）アプリケーションが規定するパペットの設定のための任意のEXTended Vendor Dataセクション |
 | 4                            | ペイロードカウント                                           | （EXTが存在する場合）このEXTセクション中のJSONペイロードの数量 |
-| EXTセクションの終わりまで    | [EXTセクションブロブ](https://github.com/Inochi2D/inochi2d/wiki/INP-Data-Interchange-Format#EXTended-Vendor-Data-Blob) | （EXTが存在する場合）このEXTセクションのEXTセクションブロブ  |
+| EXTセクションの終わりまで    | [EXTセクションブロブ](https://github.com/Inochi2D/inochi2d/wiki/INPデータ置換フォーマット#EXTended-Vendor-Data-ブロブ) | （EXTが存在する場合）このEXTセクションのEXTセクションブロブ  |
 
 
 
@@ -33,12 +33,12 @@ INP（**In**ochi **P**uppet）は、Inochi2Dパペットデータを置換する
 | **長さ（バイト）** | **コンテンツ**                   | **備考**                                                     |
 | ------------------ | -------------------------------- | ------------------------------------------------------------ |
 | 4                  | テクスチャペイロードの長さ       |                                                              |
-| 1                  | テクスチャエンコーディングタイプ | 使用されているテクスチャエンコーディングを定義する。[テクスチャエンコーディング](https://github.com/Inochi2D/inochi2d/wiki/INP-Data-Interchange-Format#Texture-Encoding)の項を参照 |
+| 1                  | テクスチャエンコーディングタイプ | 使用されているテクスチャエンコーディングを定義する。[テクスチャエンコーディング](https://github.com/Inochi2D/inochi2d/wiki/INPデータ置換フォーマット#テクスチャエンコーディング)の項を参照 |
 | *ペイロードの長さ* | テクスチャデータ                 |                                                              |
 
 
 
-## EXTended Vandor Data ブロブ
+## EXTended Vendor Data ブロブ
 
 | **長さ（バイト）** | **コンテンツ**   | **備考**                      |
 | ------------------ | ---------------- | ----------------------------- |
