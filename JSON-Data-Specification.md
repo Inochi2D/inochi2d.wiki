@@ -1,3 +1,6 @@
+# NOTE
+This documentation is currently out of date and will be updated soon!
+
 # Table of Contents
 - [Puppets](#Puppets)
   * [Puppet](#Puppet)
