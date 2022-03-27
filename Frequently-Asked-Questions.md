@@ -26,7 +26,7 @@ Currently Inochi2D's specification does _not_ support pre-defined animation clip
 ## Does Inochi2D do face tracking?
 Inochi2D in of itself is just a format for 2D puppets/models. The official Inochi Session app and facetrack-d library provides you with the ability to use your Inochi2D puppet in conjunction with face tracking technologies.
 
-## Why does text in Inochi Creator in X language look like squares?
+## Why does text in Inochi Creator in X language look like question marks?
 Inochi Creator uses ImGui to render its UI, as of current ImGui does not support dynamically loading glyphs from fonts, and loading every text character under the sun would be bad for performance. Until dynamic character loading is in place English and Japanese are the main supported languages.  
 Translations may specify metadata files with font and glyph range information for their respective languages, but text from those languages will only render properly if you set Inochi Creator to that language.  
 Inochi Creator does not support languages that require advanced font shaping (eg. Arabic) as well as right-to-left languages currently due to ImGui limitations. If those limitations some day get solved we'll let you know.
