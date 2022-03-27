@@ -3,7 +3,7 @@ Nothing, Inochi2D is free, BSD 2-clause licensed software. You may download and 
 You can _optionally_ support development on [Patreon](https://www.patreon.com/clipsey), though this is completely optional and no features will be gated away under a Patreon requirement.
 
 ## Is Inochi2D ready for use?
-Inochi2D and the accompanying tools are still heavily work-in-progress. While they at this point _can_ be used, we do still not recommend using it in a production setting unless you're ready to deal with the potential crashes and bugs that may pop up.
+Inochi2D and the accompanying tools are still heavily work-in-progress. While they at this point _can_ be used, we do still not recommend using it in a production setting unless you're ready to deal with the potential crashes, terrible user interface decisions and bugs that may pop up. These will get solved with time, but during this beta stage the tooling can be a bit barebones.
 
 ## Can I load my PSD file in to Inochi Creator?
 Yes, under the File->Import menu you can import Photoshop PSD documents, do note that PSD support is still a work in progress and some metadata may load incorrectly (blending modes being applied wrong or layers being hidden that shouldn't)  
