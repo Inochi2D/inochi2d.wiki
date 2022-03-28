@@ -9,8 +9,8 @@ Inochi2D and the accompanying tools are still heavily work-in-progress. While th
 Yes, under the File->Import menu you can import Photoshop PSD documents, do note that PSD support is still a work in progress and some metadata may load incorrectly (blending modes being applied wrong or layers being hidden that shouldn't)  
 You may need to do some manual work setting blending modes and unhiding/hiding nodes in the node tree in that case.
 
-## Can I use my Live2D models with Inochi2D
-No, Inochi2D is an entirely new open format that is on a fundamental level incompatible with Live2D.
+## Can I use my existing Live2D models with Inochi2D?
+No, Inochi2D is an entirely new open format that is on a fundamental level incompatible with Live2D. As such the model will have to be re-rigged for Inochi2D. Inochi2D should for the most part be compatible with PSDs cut for Live2D use, though.
 
 ## What advantages does Inochi2D have over Live2D?
 Inochi2D has multiple advantages, some still in development:
