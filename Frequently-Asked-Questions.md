@@ -30,3 +30,7 @@ Inochi2D in of itself is just a format for 2D puppets/models. The official Inoch
 Inochi Creator uses ImGui to render its UI, as of current ImGui does not support dynamically loading glyphs from fonts, and loading every text character under the sun would be bad for performance. Until dynamic character loading is in place English and Japanese are the main supported languages.  
 Translations may specify metadata files with font and glyph range information for their respective languages, but text from those languages will only render properly if you set Inochi Creator to that language.  
 Inochi Creator does not support languages that require advanced font shaping (eg. Arabic) as well as right-to-left languages currently due to ImGui limitations. If those limitations some day get solved we'll let you know.
+
+## I would like to use Inochi2D for blockchain/web3/etc., is this supported?
+**_No_**, and we're not interested in any "projects" using that technology.  
+If this question is relevant to what you're doing then please piss off.
