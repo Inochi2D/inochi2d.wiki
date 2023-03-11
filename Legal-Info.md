@@ -54,7 +54,10 @@ We provide tools to let riggers and artists embed licensing and usage right info
 
 ## Data Collection
 ### Our Software
-Inochi2D does not intentionally collect data from our users, though some of the services, such as Discord that we use will themselves collect analytical data and the like. We ask that users using our communication channels check terms and privacy policy of the individual services.
+Inochi2D does not intentionally collect data from our users. All data collected by our software is always stored locally and used to make the core application functionality function.
+
+### Services we use
+Some of the services, such as Discord that we use will themselves collect analytical data and the like. We ask that users using our communication channels check terms and privacy policy of the individual services.
 
 ### Store Fronts
 By downloading Inochi2D software from online stores such as itch.io, Steam or the like, anonymized analytics are collected by the individual platform holders. Mainly what file was downloaded and which country and OS it was downloaded from. For GDPR requests we ask that you contact the individual store-fronts.
