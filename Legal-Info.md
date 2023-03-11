@@ -27,7 +27,7 @@ This may entail
 You may not claim, without prior written permission from the lead project maintainer and/or concerning party, that the Inochi2D Project, Inochi2D Project Maintainers or contributors endorses your product or creation.
 
 ## Branding and Assets
-Inochi2D's [branding](https://github.com/Inochi2D/branding) (logos, our mascot, etc.) may only be used outside of our software with explicit permission from project maintainer-ship. This permission may be revoked at any time with a written notice to the party, after which AT LEAST 1 week is granted to remove branding assets from offending products.
+Inochi2D's [branding](https://github.com/Inochi2D/branding) (logos, our mascot, etc.) may only be used outside of our software with explicit permission from the project maintainership. This permission may be revoked at any time with a written notice to the party, after which AT LEAST 1 week is granted to remove branding assets from offending products.
 
 We make an exception for our mascot, Ada, for which **non-commercial** creations are generally allowed.
 
